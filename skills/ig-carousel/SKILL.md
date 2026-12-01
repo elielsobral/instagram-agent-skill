@@ -9,6 +9,12 @@ description: >-
 
 # ig-carousel
 
+> **Aviso (Instagram Factory):** para a marca Eliel Sobral, use a skill
+> `carrossel` — ela é em português, conhece a marca, o estilo Litania, o molde
+> de roteiro e o pipeline real de export/publicação (`factory.mjs`). Esta skill
+> fica como repertório genérico de regras de capa e estrutura; não a use para
+> produzir a peça final.
+
 Carousels are the highest-dwell format on the grid, because a swipe is an
 interaction and a scroll is not. They also get a second chance: Instagram can
 show a carousel again starting from a later slide to someone who did not engage
